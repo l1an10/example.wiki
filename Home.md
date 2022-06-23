@@ -3,3 +3,8 @@ Welcome to the example wiki!
 
 
 ![image](https://user-images.githubusercontent.com/25925573/175205634-ec6802df-3925-4dda-a870-0ba96243f279.png)
+
+* docker
+* kubelet
+* kubectl
+* kubeadm
